@@ -1,0 +1,11 @@
+*
+!.gitignore
+!server.py
+!client_core.py
+!client_gui.py 
+!client_cli.py
+!README.md
+!requirements.txt
+!protos/
+!file_manager_pb2_grpc.py
+!file_manager_pb2.py
